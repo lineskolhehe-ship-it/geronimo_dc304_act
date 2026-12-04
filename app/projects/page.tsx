@@ -9,12 +9,12 @@ const projects = [
 
 export default function ProjectsPage() {
   return (
-    <main>
-      <h1>Projects</h1>
+    <main className="mx-auto max-w-2xl p-8">
+      <h1 className="mb-6 text-3xl font-bold">Projects</h1>
       {projects.map((project) => (
-        <div key={project.id}>
-          <h2>{project.name}</h2>
-          <p>{project.description}</p>
+        <div key={project.id} className="mb-4 rounded border bg-white p-4">
+          <h2 className="text-xl font-semibold">{project.name}</h2>
+          <p className="text-gray-700">{project.description}</p>
         </div>
       ))}
     </main>
